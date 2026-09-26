@@ -2,7 +2,9 @@
 
 log_info "Installing/Updating direnv..."
 
-curl -s https://direnv.net/install.sh \
+mkdir -p ~/.local/bin || exit 1
+
+curl -fsS https://direnv.net/install.sh \
   | bin_path=~/.local/bin /bin/bash \
   || exit 1
 
