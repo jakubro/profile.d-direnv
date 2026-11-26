@@ -162,7 +162,7 @@ __node__install_node__() {
 
   # check if there's already a default node.js version
   local default
-  default=$(nvm alias default >/dev/null)
+  default=$(nvm alias default 2>/dev/null || true)
 
   nvm install "$version" >/dev/null || return 1
 
