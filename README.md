@@ -1,5 +1,7 @@
 # profile.d-direnv
 
+> **Superseded by [profile.d-mise](https://github.com/jakubro/profile.d-mise),** which manages per-directory environments with [mise](https://mise.jdx.dev/). This plugin stays available for setups that already use it.
+
 A plugin for [profile.d](https://github.com/jakubro/profile.d) that integrates [direnv](https://direnv.net/) - a
 powerful environment switcher for the shell that loads and unloads environment variables depending on the current
 directory.
